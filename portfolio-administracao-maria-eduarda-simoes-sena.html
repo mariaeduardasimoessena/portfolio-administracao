@@ -1,0 +1,1196 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Portfólio de Administração, Maria Eduarda Simões Sena</title>
+<meta name="description" content="Portfólio de administração de Maria Eduarda Simões Sena, com experiência em caixa e valores, estoque e inventário, planilhas de escalas, registro de ocorrências, documentos e sistemas." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --bg:#f6efe3;--bg-soft:#efe4d2;--surface:#fffaf1;--surface-2:#fbf4e8;
+    --ink:#2b171b;--ink-soft:#5d444a;--wine:#5c1a24;--wine-deep:#3d0f17;--wine-bright:#7a2432;
+    --gold:#b98a3e;--gold-soft:#d9bc82;--line:#e0cfb2;--line-strong:#cdb287;--chip:#f3e7d3;
+    --ok:#38664a;--warn:#9a5a12;--shadow:0 18px 45px rgba(61,15,23,.14);--radius:18px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#1d0d11;--bg-soft:#2a1218;--surface:#2e151c;--surface-2:#361a22;
+      --ink:#f6ead9;--ink-soft:#d8bfb4;--wine:#e8b7bf;--wine-deep:#f3d9c8;--wine-bright:#e79aa6;
+      --gold:#d9ae62;--gold-soft:#8a6a35;--line:#4d2831;--line-strong:#6b3a44;--chip:#3d1e27;
+      --ok:#9fd3ae;--warn:#f0c07a;--shadow:0 18px 45px rgba(0,0,0,.35);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+  h1,h2,h3{font-family:"Newsreader",Georgia,serif;line-height:1.12;margin:0;font-weight:600}
+  p{margin:0}
+  a{color:inherit}
+  button{font:inherit;cursor:pointer}
+  input{font:inherit}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+  .hero-in>*,.about>*,.panel-grid>*,.cols>*,.edu>*,.job>*,.area-row>*{min-width:0}
+
+  .topbar{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .topbar-in{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:62px}
+  .brand{display:flex;flex-direction:column;line-height:1.25;padding:8px 0}
+  .brand strong{font-size:.98rem}
+  .brand span{font-size:.78rem;color:var(--gold);font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+  .nav{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}
+  .nav a{text-decoration:none;font-size:.92rem;font-weight:600;color:var(--ink-soft);padding:10px 12px;border-radius:999px;min-height:40px;display:inline-flex;align-items:center}
+  .nav a:hover{color:var(--wine);background:var(--chip)}
+
+  .hero{background:radial-gradient(900px 420px at 85% -10%,rgba(185,138,62,.22),transparent 60%),linear-gradient(160deg,var(--wine-deep),var(--wine) 58%,var(--wine-bright));color:#f8eedd;overflow:hidden}
+  @media (prefers-color-scheme: dark){.hero{background:radial-gradient(900px 420px at 85% -10%,rgba(217,174,98,.18),transparent 60%),linear-gradient(160deg,#20090e,#3d0f17 58%,#571b27)}}
+  .hero-in{display:grid;grid-template-columns:1.12fr .88fr;gap:44px;padding:58px 0 54px;align-items:center}
+  .eyebrow{font-size:.8rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-soft);margin-bottom:16px}
+  .hero h1{font-size:clamp(2.5rem,6vw,4.2rem);color:#fff7e8}
+  .hero .role{font-family:"Newsreader",Georgia,serif;font-size:clamp(1.25rem,2.6vw,1.65rem);color:#ecd9b8;margin-top:14px;line-height:1.35}
+  .hero .intro{margin-top:20px;font-size:1.05rem;color:#f3e4cf;max-width:56ch}
+  .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:12px 22px;border-radius:999px;font-weight:700;font-size:.97rem;text-decoration:none;border:1px solid transparent;transition:transform .15s ease,background .15s ease}
+  .btn:hover{transform:translateY(-1px)}
+  .btn-gold{background:var(--gold);color:#2b171b}
+  .btn-gold:hover{background:var(--gold-soft)}
+  .btn-ghost{border-color:rgba(248,238,221,.55);color:#f8eedd;background:transparent}
+  .btn-ghost:hover{background:rgba(248,238,221,.12)}
+  .btn-wine{background:var(--wine);color:#f8eedd}
+  @media (prefers-color-scheme: dark){.btn-wine{background:#7a2432;color:#fff7e8}}
+  .areas{display:flex;flex-wrap:wrap;gap:9px;margin-top:28px}
+  .areas span{border:1px solid rgba(217,188,130,.55);color:#f6e7cd;border-radius:999px;padding:7px 14px;font-size:.88rem;font-weight:600}
+
+  /* Cena animada de abertura */
+  .stage-card{background:rgba(255,250,241,.07);border:1px solid rgba(217,188,130,.45);border-radius:22px;padding:20px}
+  .stage-head{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:14px}
+  .stage-head h2{font-size:1.3rem;color:#fff7e8}
+  .play-btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:9px 16px;border-radius:999px;border:1px solid rgba(217,188,130,.7);background:rgba(61,15,23,.35);color:#f8eedd;font-weight:700;font-size:.9rem}
+  .play-btn:hover{background:rgba(61,15,23,.55)}
+  .stage{position:relative;border-radius:16px;background:linear-gradient(170deg,#fbf0da,#eedcba);overflow:hidden;min-height:330px;display:flex;align-items:flex-end;justify-content:center}
+  .stage::before{content:"";position:absolute;inset:auto 0 0 0;height:64px;background:linear-gradient(180deg,rgba(185,138,62,.0),rgba(185,138,62,.35))}
+  .stage .madu-slot{position:relative;z-index:2;width:min(230px,62vw);margin-top:64px}
+  .stage-chips{position:absolute;z-index:3;inset:14px 14px auto 14px;display:flex;flex-wrap:wrap;gap:7px;justify-content:center}
+  .stage-chips span{background:rgba(255,250,241,.85);color:#5c1a24;border:1px solid #d9bc82;border-radius:999px;padding:4px 11px;font-size:.78rem;font-weight:700;transition:background .3s ease,color .3s ease,transform .3s ease}
+  .stage-chips span.active{background:#5c1a24;color:#f8eedd;transform:translateY(-2px)}
+  .stage-caption{margin-top:16px;color:#f6e7cd;font-size:1.02rem;min-height:3.3em}
+  .stage-progress{height:6px;border-radius:999px;background:rgba(248,238,221,.22);overflow:hidden;margin-top:10px}
+  .stage-progress i{display:block;height:100%;width:0;background:var(--gold);border-radius:999px}
+  .paused .madu-svg,.paused .madu-svg *{animation-play-state:paused !important}
+
+  /* Mini Madu ilustrada */
+  .madu-svg{display:block;width:100%;height:auto;animation:madu-bob 3.2s ease-in-out infinite}
+  @keyframes madu-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+  .madu-svg .eye{transform-box:fill-box;transform-origin:center;animation:madu-blink 4.6s infinite}
+  @keyframes madu-blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.08)}}
+  .madu-svg .arm-r{transform-box:fill-box;transform-origin:12% 8%;animation:madu-arm 2.8s ease-in-out infinite}
+  @keyframes madu-arm{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-7deg)}}
+  .madu-svg .prop{animation:madu-prop 2.8s ease-in-out infinite}
+  @keyframes madu-prop{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+  .madu-svg .bar{transform-box:fill-box;transform-origin:bottom;animation:madu-bar 2.2s ease-in-out infinite}
+  .madu-svg .bar2{animation-delay:.25s}.madu-svg .bar3{animation-delay:.5s}
+  @keyframes madu-bar{0%,100%{transform:scaleY(.72)}50%{transform:scaleY(1)}}
+  .madu-svg .check{stroke-dasharray:40;stroke-dashoffset:40;animation:madu-check 2.8s ease forwards infinite}
+  @keyframes madu-check{0%,25%{stroke-dashoffset:40}55%,100%{stroke-dashoffset:0}}
+  .madu-svg .paper{animation:madu-paper 3s ease-in-out infinite}
+  .madu-svg .paper2{animation-delay:.4s}
+  @keyframes madu-paper{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-7px) rotate(-2deg)}}
+
+  .strip{border-bottom:1px solid var(--line);background:var(--surface-2)}
+  .strip-in{display:flex;flex-wrap:wrap;gap:10px 34px;padding:20px 0;align-items:center}
+  .strip-in div{display:flex;align-items:baseline;gap:9px}
+  .strip-in strong{color:var(--wine);font-size:1rem}
+  .strip-in span{color:var(--ink-soft);font-size:.9rem}
+
+  section{padding:66px 0}
+  section.alt{background:var(--surface-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .sec-head{max-width:780px;margin-bottom:36px}
+  .sec-head .kicker{font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+  .sec-head h2{font-size:clamp(1.9rem,4vw,2.7rem);color:var(--wine-deep)}
+  .sec-head p{margin-top:14px;color:var(--ink-soft);font-size:1.03rem}
+
+  .about{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:start}
+  .about .lead{font-family:"Newsreader",Georgia,serif;font-size:1.45rem;line-height:1.45;color:var(--wine-deep)}
+  .about p+p{margin-top:16px;color:var(--ink-soft)}
+  .principles{border-top:2px solid var(--gold);padding-top:8px}
+  .principles div{padding:16px 0;border-bottom:1px solid var(--line)}
+  .principles h3{font-size:1.15rem;color:var(--wine);margin-bottom:5px}
+  .principles p{color:var(--ink-soft);font-size:.97rem}
+
+  .area-rows{border-top:1px solid var(--line-strong)}
+  .area-row{display:grid;grid-template-columns:290px 1fr;gap:26px;padding:22px 6px;border-bottom:1px solid var(--line);align-items:baseline}
+  .area-row h3{font-size:1.3rem;color:var(--wine)}
+  .area-row p{color:var(--ink-soft)}
+
+  .timeline{border-top:1px solid var(--line-strong)}
+  .job{display:grid;grid-template-columns:230px 1fr;gap:34px;padding:30px 6px;border-bottom:1px solid var(--line)}
+  .job .when{color:var(--gold);font-weight:700;font-size:.92rem}
+  .job .where{color:var(--ink-soft);font-size:.95rem;margin-top:4px}
+  .job h3{font-size:1.45rem;color:var(--wine-deep)}
+  .job ul{margin:12px 0 0;padding-left:20px;color:var(--ink-soft);display:grid;gap:7px}
+  .job li::marker{color:var(--gold)}
+  .job .tasks{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
+  .job .tasks span{background:var(--chip);color:var(--wine);border-radius:999px;padding:5px 12px;font-size:.85rem;font-weight:600}
+
+  /* Cenas da mini Madu */
+  .scenes{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-bottom:34px}
+  .scene{background:linear-gradient(170deg,var(--surface),var(--chip));border:1px solid var(--line);border-radius:var(--radius);padding:20px 20px 16px;text-align:center}
+  .scene .madu-slot{width:132px;margin:0 auto}
+  .scene h3{font-size:1.12rem;color:var(--wine);margin-top:8px}
+  .scene p{color:var(--ink-soft);font-size:.93rem;margin-top:5px}
+
+  .tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}
+  .tab{min-height:48px;padding:11px 20px;border-radius:999px;border:1px solid var(--line-strong);background:var(--surface);color:var(--ink-soft);font-weight:700;font-size:.95rem}
+  .tab[aria-selected="true"]{background:var(--wine);border-color:var(--wine);color:#f8eedd}
+  @media (prefers-color-scheme: dark){.tab[aria-selected="true"]{background:#7a2432;color:#fff7e8}}
+  .panel{background:var(--surface);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);padding:34px}
+  .panel[hidden]{display:none}
+  .panel-top{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;align-items:flex-start}
+  .panel h3{font-size:clamp(1.55rem,3.4vw,2.1rem);color:var(--wine-deep);max-width:26ch}
+  .badge{background:var(--chip);color:var(--wine);border:1px solid var(--line-strong);font-size:.8rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:7px 13px;border-radius:999px}
+  .panel .desc{color:var(--ink-soft);max-width:76ch;margin-top:12px}
+  .panel-grid{display:grid;grid-template-columns:1fr 1.18fr;gap:36px;margin-top:28px;align-items:start}
+  .panel h4{margin:0 0 12px;font-size:.85rem;letter-spacing:.13em;text-transform:uppercase;color:var(--gold)}
+  .steps{list-style:none;counter-reset:step;margin:0;padding:0;display:grid;gap:14px}
+  .steps li{counter-increment:step;display:flex;gap:14px;color:var(--ink-soft)}
+  .steps li::before{content:counter(step);flex:0 0 auto;width:30px;height:30px;border-radius:50%;background:var(--wine);color:#f8eedd;font-weight:700;font-size:.9rem;display:flex;align-items:center;justify-content:center;margin-top:1px}
+  @media (prefers-color-scheme: dark){.steps li::before{background:#7a2432}}
+  .tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+  .tools span{background:var(--chip);border-radius:999px;padding:6px 13px;font-size:.87rem;font-weight:600;color:var(--wine)}
+  .shows{margin-top:22px;padding:16px 18px;border-left:3px solid var(--gold);background:var(--surface-2);color:var(--ink-soft);border-radius:0 12px 12px 0}
+  .shows strong{color:var(--wine)}
+
+  /* Controles interativos */
+  .controls{display:grid;gap:12px;margin-bottom:16px}
+  .search{display:grid;gap:6px;font-size:.9rem;font-weight:700;color:var(--wine)}
+  .search input{min-height:48px;padding:11px 14px;border-radius:12px;border:1px solid var(--line-strong);background:var(--surface);color:var(--ink);width:100%}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip-btn{min-height:42px;padding:8px 15px;border-radius:999px;border:1px solid var(--line-strong);background:var(--surface-2);color:var(--ink-soft);font-weight:700;font-size:.9rem}
+  .chip-btn[aria-pressed="true"]{background:var(--wine);border-color:var(--wine);color:#f8eedd}
+  @media (prefers-color-scheme: dark){.chip-btn[aria-pressed="true"]{background:#7a2432;color:#fff7e8}}
+  .summary{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+  .summary div{flex:1 1 120px;background:var(--surface-2);border:1px solid var(--line);border-radius:14px;padding:12px 14px;text-align:center}
+  .summary strong{display:block;font-family:"Newsreader",Georgia,serif;font-size:1.7rem;color:var(--wine);line-height:1.1}
+  .summary span{font-size:.84rem;color:var(--ink-soft);font-weight:600}
+
+  .sheet{border:1px solid var(--line-strong);border-radius:14px;overflow:hidden;background:var(--surface);max-width:100%}
+  .sheet-head{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap;background:var(--wine);color:#f6e7cd;padding:11px 16px;font-size:.88rem;font-weight:700}
+  @media (prefers-color-scheme: dark){.sheet-head{background:#4a1420}}
+  .sheet-head span:last-child{font-weight:500;color:var(--gold-soft);font-size:.8rem}
+  .sheet table{width:100%;border-collapse:collapse;font-size:.92rem;table-layout:fixed}
+  .sheet th{text-align:left;background:var(--chip);color:var(--wine);padding:10px 12px;font-size:.78rem;letter-spacing:.04em;text-transform:uppercase;border-bottom:1px solid var(--line-strong);overflow-wrap:anywhere}
+  .sheet td{padding:10px 12px;border-bottom:1px solid var(--line);color:var(--ink-soft);overflow-wrap:anywhere}
+  .sheet tr:last-child td{border-bottom:none}
+  .sheet td:first-child{color:var(--ink);font-weight:600}
+  .num{text-align:right;font-variant-numeric:tabular-nums}
+  th.num{text-align:right}
+  .pill{display:inline-block;max-width:100%;padding:3px 10px;border-radius:999px;font-size:.8rem;font-weight:700;white-space:normal;text-align:center;overflow-wrap:anywhere}
+  .pill-ok{background:rgba(56,102,74,.14);color:var(--ok)}
+  .pill-warn{background:rgba(154,90,18,.16);color:var(--warn)}
+  .pill-bad{background:rgba(122,36,50,.14);color:var(--wine-bright)}
+  .sheet-note{padding:11px 16px;font-size:.84rem;color:var(--ink-soft);background:var(--surface-2);border-top:1px solid var(--line)}
+  .empty-row td{text-align:center;padding:20px 12px}
+
+  /* Gráficos */
+  .chart{margin-top:20px;border:1px solid var(--line);border-radius:14px;padding:18px;background:var(--surface-2)}
+  .chart h4{margin-bottom:6px}
+  .chart .chart-note{color:var(--ink-soft);font-size:.88rem;margin-bottom:14px}
+  .bar-row{display:grid;grid-template-columns:128px 1fr 52px;gap:12px;align-items:center;margin-top:10px;font-size:.9rem}
+  .bar-row .bar-label{color:var(--ink);font-weight:600;overflow-wrap:anywhere}
+  .bar-track{height:16px;border-radius:999px;background:var(--chip);overflow:hidden}
+  .bar-fill{height:100%;border-radius:999px;background:linear-gradient(90deg,var(--gold),var(--wine-bright));transition:width .5s ease}
+  .bar-row .bar-value{color:var(--ink-soft);font-weight:700;text-align:right;font-variant-numeric:tabular-nums}
+
+  /* Checklist documental */
+  .checklist{display:grid;gap:10px;margin-top:4px}
+  .check-item{display:flex;gap:13px;align-items:center;text-align:left;width:100%;min-height:52px;padding:12px 15px;border-radius:14px;border:1px solid var(--line);background:var(--surface-2);color:var(--ink-soft);font-size:.97rem}
+  .check-item .box{flex:0 0 auto;width:28px;height:28px;border-radius:9px;border:2px solid var(--line-strong);display:flex;align-items:center;justify-content:center;color:transparent;font-weight:800;background:var(--surface)}
+  .check-item[aria-pressed="true"]{color:var(--ink);border-color:var(--gold)}
+  .check-item[aria-pressed="true"] .box{background:var(--wine);border-color:var(--wine);color:#f8eedd}
+  @media (prefers-color-scheme: dark){.check-item[aria-pressed="true"] .box{background:#7a2432}}
+  .progress-row{display:flex;justify-content:space-between;gap:14px;align-items:baseline;margin:18px 0 8px}
+  .progress-row strong{color:var(--wine);font-size:1.05rem}
+  .progress-row span{color:var(--ink-soft);font-size:.9rem}
+  .progress-track{height:14px;border-radius:999px;background:var(--chip);overflow:hidden}
+  .progress-fill{height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,var(--gold),var(--wine-bright));transition:width .45s ease}
+  .progress-msg{margin-top:12px;color:var(--ink-soft);min-height:1.6em}
+  .progress-msg strong{color:var(--wine)}
+  .reset-btn{margin-top:8px;min-height:44px;padding:9px 18px;border-radius:999px;border:1px solid var(--line-strong);background:transparent;color:var(--wine);font-weight:700}
+
+  /* Escalas */
+  .week-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+  .day-btn{min-height:104px;border-radius:14px;border:1px solid var(--line);background:var(--surface-2);padding:12px 10px;text-align:left;color:var(--ink-soft);display:grid;gap:5px;align-content:start}
+  .day-btn strong{color:var(--wine);font-size:.98rem}
+  .day-btn span{font-size:.83rem;line-height:1.4}
+  .day-btn .tag{justify-self:start;background:var(--chip);color:var(--wine);border-radius:999px;padding:2px 9px;font-size:.74rem;font-weight:700}
+  .day-btn[aria-pressed="true"]{border-color:var(--gold);background:var(--chip);box-shadow:inset 0 0 0 1px var(--gold)}
+  .day-detail{margin-top:16px;border:1px dashed var(--line-strong);border-radius:14px;padding:18px;background:var(--surface-2)}
+  .day-detail h4{margin-bottom:8px}
+  .day-detail p{color:var(--ink-soft)}
+  .day-detail p+p{margin-top:8px}
+  .day-detail strong{color:var(--wine)}
+
+  .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+  .col-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+  .col-card h3{font-size:1.3rem;color:var(--wine);margin-bottom:14px}
+  .col-card ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;color:var(--ink-soft)}
+  .col-card li{display:flex;gap:10px;align-items:flex-start}
+  .col-card li::before{content:"";flex:0 0 auto;width:7px;height:7px;border-radius:50%;background:var(--gold);margin-top:9px}
+  .col-card li strong{color:var(--ink)}
+  .skill-chart{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+  .skill-chart h3{font-size:1.35rem;color:var(--wine);margin-bottom:6px}
+  .skill-chart .chart-note{color:var(--ink-soft);font-size:.92rem;margin-bottom:12px}
+  .skill-chart .bar-row{grid-template-columns:210px 1fr 190px}
+  .skill-chart .bar-value{text-align:left;font-weight:600}
+
+  .edu{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:start}
+  .edu-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+  .edu-card h3{font-size:1.35rem;color:var(--wine);margin-bottom:16px}
+  .edu-card ul{list-style:none;margin:0;padding:0}
+  .edu-card li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);color:var(--ink-soft)}
+  .edu-card li:last-child{border-bottom:none}
+  .edu-card li strong{color:var(--ink);font-weight:600}
+  .edu-card .meta{white-space:nowrap;color:var(--gold);font-weight:700;font-size:.9rem}
+  .degree{background:linear-gradient(150deg,var(--wine-deep),var(--wine));color:#f6e7cd;border-radius:var(--radius);padding:30px;margin-bottom:26px}
+  @media (prefers-color-scheme: dark){.degree{background:linear-gradient(150deg,#2a0d13,#4a1420)}}
+  .degree .kicker{font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-soft);margin-bottom:10px}
+  .degree h3{font-size:1.7rem;color:#fff7e8;margin-bottom:10px}
+  .degree p{color:#f0dec4}
+
+  .future{max-width:820px;margin:0 auto;text-align:center}
+  .future p{font-family:"Newsreader",Georgia,serif;font-size:clamp(1.3rem,3vw,1.7rem);line-height:1.5;color:var(--wine-deep)}
+  .contact{background:linear-gradient(155deg,var(--wine-deep),var(--wine) 60%,var(--wine-bright));color:#f8eedd;border-radius:26px;padding:52px 40px;text-align:center}
+  @media (prefers-color-scheme: dark){.contact{background:linear-gradient(155deg,#20090e,#3d0f17 60%,#571b27)}}
+  .contact h2{font-size:clamp(1.9rem,4.4vw,2.8rem);color:#fff7e8}
+  .contact p{margin:16px auto 28px;max-width:58ch;color:#f3e4cf}
+  footer{padding:36px 0 48px;border-top:1px solid var(--line)}
+  .foot-in{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;align-items:center}
+  .foot-in strong{color:var(--wine-deep)}
+  .foot-in span{color:var(--ink-soft);font-size:.93rem}
+  .foot-in a{font-weight:700;color:var(--wine);text-decoration:none;padding:10px 4px;display:inline-flex;min-height:40px;align-items:center}
+  .foot-in a:hover{text-decoration:underline}
+
+  @media (max-width:880px){
+    .hero-in{grid-template-columns:1fr;padding:46px 0 44px;gap:34px}
+    .about,.panel-grid,.edu{grid-template-columns:1fr}
+    .cols,.scenes{grid-template-columns:1fr}
+    .scene .madu-slot{width:118px}
+    .area-row{grid-template-columns:1fr;gap:6px}
+    .job{grid-template-columns:1fr;gap:10px}
+    .nav{display:none}
+    section{padding:50px 0}
+    .panel{padding:24px 20px}
+    .contact{padding:40px 24px}
+    .week-grid{grid-template-columns:repeat(2,1fr)}
+    .skill-chart .bar-row{grid-template-columns:1fr;gap:5px}
+    .skill-chart .bar-value{text-align:left}
+  }
+  @media (max-width:560px){
+    .wrap{padding:0 18px}
+    .sheet table{font-size:.8rem}
+    .sheet th{padding:8px 4px;font-size:.64rem;letter-spacing:0;overflow-wrap:normal;word-break:keep-all}
+    .sheet td{padding:8px 6px}
+    .pill{display:block;padding:3px 3px;font-size:.7rem;line-height:1.35}
+    .edu-card li{flex-direction:column;gap:2px}
+    .tab{flex:1 1 auto}
+    .bar-row{grid-template-columns:96px 1fr 44px;gap:9px;font-size:.84rem}
+    .stage{min-height:300px}
+    .stage-caption{min-height:4.9em}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .btn,.bar-fill,.progress-fill{transition:none}
+    .madu-svg,.madu-svg *{animation:none !important}
+  }
+  @media print{
+    .topbar,.tabs,.controls,.play-btn,.reset-btn{display:none}
+    .panel[hidden]{display:block;margin-top:24px}
+    section{padding:28px 0}
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <div class="brand">
+      <strong>Maria Eduarda Simões Sena</strong>
+      <span>Administração</span>
+    </div>
+    <nav class="nav" aria-label="Navegação do portfólio">
+      <a href="#sobre">Sobre</a>
+      <a href="#experiencia">Experiência</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#formacao">Formação</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap hero-in">
+    <div>
+      <p class="eyebrow">Portfólio de administração</p>
+      <h1>Maria Eduarda Simões Sena</h1>
+      <p class="role">Estudante de Investigação Forense e Perícia Criminal na UNIASSELVI, em busca de estágio na área administrativa.</p>
+      <p class="intro">Minha experiência administrativa nasceu dentro dos trabalhos que eu já tive, nas tarefas reais do dia a dia. Eu confiro caixa e valores, controlo estoque e inventário, monto planilhas de escalas, registro ocorrências, organizo informações e uso sistemas de acompanhamento, sempre em operações de ritmo alto onde um número errado vira problema para todo mundo.</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="https://www.linkedin.com/in/maria-simoes-9bb833417/" target="_blank" rel="noopener">Ver meu LinkedIn</a>
+        <a class="btn btn-ghost" href="#projetos">Explorar meus projetos</a>
+      </div>
+      <div class="areas" aria-label="Áreas de interesse">
+        <span>Estágio administrativo</span>
+        <span>Assistente jurídico</span>
+        <span>Backoffice</span>
+        <span>Operações bancárias</span>
+        <span>Análise documental</span>
+        <span>Financeiro</span>
+        <span>Seguros</span>
+      </div>
+    </div>
+
+    <div class="stage-card" id="stage-card">
+      <div class="stage-head">
+        <h2>Minha experiência em cena</h2>
+        <button class="play-btn" id="play-btn" type="button" aria-pressed="true"><span id="play-icon" aria-hidden="true">❚❚</span><span id="play-label">Pausar</span></button>
+      </div>
+      <div class="stage" aria-label="Cena animada com minha versão ilustrada mostrando as tarefas administrativas que eu já faço">
+        <div class="stage-chips" id="stage-chips" aria-hidden="true">
+          <span>Caixa e valores</span>
+          <span>Estoque e inventário</span>
+          <span>Planilhas de escalas</span>
+          <span>Ocorrências</span>
+          <span>Documentos</span>
+          <span>Sistemas</span>
+        </div>
+        <div class="madu-slot" id="stage-madu"></div>
+      </div>
+      <p class="stage-caption" id="stage-caption" aria-live="polite"></p>
+      <div class="stage-progress" aria-hidden="true"><i id="stage-bar"></i></div>
+    </div>
+  </div>
+</div>
+
+<div class="strip">
+  <div class="wrap strip-in" aria-label="Ferramentas e níveis">
+    <div><strong>Excel</strong><span>intermediário</span></div>
+    <div><strong>Power BI</strong><span>básico</span></div>
+    <div><strong>Pacote Office</strong><span>formação de 220 horas</span></div>
+    <div><strong>Inglês</strong><span>em aperfeiçoamento, com conversação prática de atendimento</span></div>
+  </div>
+</div>
+
+<section id="sobre">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker">Sobre mim</p>
+      <h2>Experiência construída nas tarefas, com ou sem título no cargo</h2>
+    </div>
+    <div class="about">
+      <div>
+        <p class="lead">Eu sou a Maria Eduarda, moro no Rio de Janeiro e curso Investigação Forense e Perícia Criminal, uma formação que treina olhar atento, método e cuidado com registro.</p>
+        <p>Eu nunca tive um cargo formal com nome de administração, e nem por isso minha experiência é menor. Nos trabalhos que eu tive, as tarefas administrativas estavam nas minhas mãos todos os dias, como conferir o caixa, cuidar do estoque, montar a escala da equipe em planilha, registrar ocorrência, organizar informação e acompanhar tudo em sistema.</p>
+        <p>É essa prática que eu quero levar para o estágio administrativo, jurídico, financeiro e de backoffice. Eu gosto de rotina bem desenhada, documento no lugar certo, pendência com dono e prazo, e registro que outra pessoa consegue entender depois.</p>
+      </div>
+      <div class="principles">
+        <div>
+          <h3>Conferir antes de concluir</h3>
+          <p>Valor, documento e quantidade passam por conferência antes do registro final, porque corrigir depois custa mais tempo.</p>
+        </div>
+        <div>
+          <h3>Registrar para quem vem depois</h3>
+          <p>Ocorrência, troca e pendência ficam escritas de um jeito claro, para qualquer pessoa da equipe retomar sem depender da minha memória.</p>
+        </div>
+        <div>
+          <h3>Prazo tratado como compromisso</h3>
+          <p>Eu acompanho vencimento e pendência em lista própria, com prioridade visível, para nada importante ficar esquecido na gaveta.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="areas">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker">Onde posso contribuir</p>
+      <h2>Áreas em que minha experiência se encaixa</h2>
+      <p>Eu procuro estágio em rotinas que pedem organização, conferência e registro confiável. Em cada área abaixo eu mostro o que das tarefas que eu já faço conversa com o trabalho.</p>
+    </div>
+    <div class="area-rows">
+      <div class="area-row">
+        <h3>Administrativo</h3>
+        <p>Organização de documentos e informações, planilhas de controle, apoio à rotina da equipe e acompanhamento de pendências com prazo.</p>
+      </div>
+      <div class="area-row">
+        <h3>Assistente jurídico</h3>
+        <p>Classificação e conferência de documentos, controle de prazos, registro de andamento e cuidado com informação sigilosa, reforçado pela minha formação forense e pelos estudos de LGPD.</p>
+      </div>
+      <div class="area-row">
+        <h3>Backoffice</h3>
+        <p>Conferência de dados e valores, tratamento de divergências, atualização de sistemas e registro de ocorrências com histórico completo.</p>
+      </div>
+      <div class="area-row">
+        <h3>Operações bancárias</h3>
+        <p>Experiência diária com caixa e valores em ambiente de alto fluxo, atenção a procedimento e responsabilidade no fechamento e na conferência.</p>
+      </div>
+      <div class="area-row">
+        <h3>Análise documental</h3>
+        <p>Leitura atenta de documentos, checagem de informações, identificação de inconsistência e organização por tipo, data e situação.</p>
+      </div>
+      <div class="area-row">
+        <h3>Financeiro e seguros</h3>
+        <p>Controle em planilha, conferência de valores, acompanhamento de vencimentos e apoio no registro de informações de clientes e contratos.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experiencia">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker">Experiência prática</p>
+      <h2>As tarefas administrativas que já fizeram parte do meu trabalho</h2>
+      <p>Minha trajetória passou por operação de caixa, estoque e logística. Em todas elas, o trabalho pedia precisão com número, documento e registro, que é o coração da rotina administrativa.</p>
+    </div>
+    <div class="timeline">
+      <article class="job">
+        <div>
+          <p class="when">Junho a dezembro de 2026</p>
+          <p class="where">Operação em aeroporto, Rio de Janeiro</p>
+        </div>
+        <div>
+          <h3>Atendente de operações e caixa</h3>
+          <ul>
+            <li>Operação de caixa em ambiente de alto movimento, com conferência de valores na abertura e no fechamento</li>
+            <li>Atendimento ao público com agilidade, inclusive em inglês, mantendo o registro correto de cada venda</li>
+            <li>Cumprimento de procedimentos internos de segurança e de controle em cada turno</li>
+          </ul>
+          <div class="tasks"><span>Caixa e valores</span><span>Conferência</span><span>Procedimento</span><span>Registro de vendas</span></div>
+        </div>
+      </article>
+      <article class="job">
+        <div>
+          <p class="when">Maio de 2023 a julho de 2024</p>
+          <p class="where">Pequeno negócio, Rio de Janeiro</p>
+        </div>
+        <div>
+          <h3>Atendimento, estoque e planilhas</h3>
+          <ul>
+            <li>Controle de estoque e inventário, com conferência de quantidades e atenção a divergências</li>
+            <li>Montagem de planilhas de escalas em Excel para organizar turnos da equipe</li>
+            <li>Organização da rotina da loja, com documentos e informações sempre localizáveis</li>
+          </ul>
+          <div class="tasks"><span>Estoque e inventário</span><span>Planilhas de escalas</span><span>Organização de informações</span></div>
+        </div>
+      </article>
+      <article class="job">
+        <div>
+          <p class="when">Fevereiro a dezembro de 2021</p>
+          <p class="where">Operação logística</p>
+        </div>
+        <div>
+          <h3>Apoio operacional e registro de ocorrências</h3>
+          <ul>
+            <li>Uso de sistemas e painéis de acompanhamento para seguir o andamento das entregas</li>
+            <li>Registro de ocorrências com descrição clara do problema e da providência tomada</li>
+            <li>Comunicação com a equipe por ferramenta interna para resolver pendências do dia</li>
+          </ul>
+          <div class="tasks"><span>Sistemas e painéis</span><span>Registro de ocorrências</span><span>Acompanhamento de pendências</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="projetos">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker">Projetos pessoais de estudo</p>
+      <h2>Modelos interativos para você explorar meu jeito de organizar</h2>
+      <p>Os três projetos abaixo são estudos pessoais, feitos por mim para praticar e mostrar como eu trabalho. Eles não foram entregues para nenhum cliente ou empresa, e todos os dados das tabelas e dos gráficos são exemplos criados só para demonstrar cada modelo. Pode buscar, filtrar e clicar.</p>
+    </div>
+
+    <div class="scenes" aria-label="Minha versão ilustrada nas rotinas dos projetos">
+      <div class="scene">
+        <div class="madu-slot" data-variant="docs"></div>
+        <h3>Organizando documentos</h3>
+        <p>Classificação, prazo e pendência com responsável.</p>
+      </div>
+      <div class="scene">
+        <div class="madu-slot" data-variant="sheet"></div>
+        <h3>Conferindo a planilha</h3>
+        <p>Escalas, controles e números que precisam fechar.</p>
+      </div>
+      <div class="scene">
+        <div class="madu-slot" data-variant="search"></div>
+        <h3>Resolvendo uma divergência</h3>
+        <p>Investigar a causa, registrar e dar providência.</p>
+      </div>
+    </div>
+
+    <div class="tabs" role="tablist" aria-label="Projetos pessoais de estudo">
+      <button class="tab" role="tab" id="tab-1" aria-controls="panel-1" aria-selected="true" type="button">Inventário e divergências</button>
+      <button class="tab" role="tab" id="tab-2" aria-controls="panel-2" aria-selected="false" type="button">Organização documental</button>
+      <button class="tab" role="tab" id="tab-3" aria-controls="panel-3" aria-selected="false" type="button">Escalas e ocorrências</button>
+    </div>
+
+    <article class="panel" id="panel-1" role="tabpanel" aria-labelledby="tab-1">
+      <div class="panel-top">
+        <h3>Controle de inventário e divergências para pequeno negócio</h3>
+        <span class="badge">Projeto pessoal de estudo</span>
+      </div>
+      <p class="desc">Eu montei uma planilha modelo para quem precisa saber o que tem em estoque, o que divergiu na contagem e o que precisa repor. O modelo nasceu da minha vivência com estoque e inventário, onde a falta de registro transformava diferença pequena em problema no fechamento do mês. Busque um item ou filtre pela situação para explorar.</p>
+      <div class="panel-grid">
+        <div>
+          <h4>Como funciona</h4>
+          <ol class="steps">
+            <li>Cadastro do item com código, nome, unidade e quantidade mínima de reposição</li>
+            <li>Conferência periódica comparando a quantidade esperada com a quantidade contada</li>
+            <li>Registro de cada divergência com data, responsável e possível causa</li>
+            <li>Lista de reposição gerada a partir do que ficou abaixo do mínimo</li>
+          </ol>
+          <div class="tools">
+            <span>Excel intermediário</span>
+            <span>Fórmulas de conferência</span>
+            <span>Formatação condicional</span>
+          </div>
+          <p class="shows"><strong>O que esse projeto mostra de mim:</strong> eu penso em controle como rotina, com conferência, registro de causa e providência, e não como uma contagem solta de vez em quando.</p>
+          <div class="chart" aria-label="Gráfico de divergências do modelo de inventário">
+            <h4>Divergências por item</h4>
+            <p class="chart-note">Gráfico com os dados de exemplo exibidos na tabela. Ele muda junto com a busca e com o filtro.</p>
+            <div id="inv-chart"></div>
+          </div>
+        </div>
+        <div>
+          <div class="controls">
+            <label class="search">Buscar item na planilha modelo
+              <input id="inv-search" type="search" placeholder="Exemplo, pastas, leite, canetas" autocomplete="off" />
+            </label>
+            <div class="chips" id="inv-filters" role="group" aria-label="Filtrar itens pela situação">
+              <button class="chip-btn" type="button" data-filter="todas" aria-pressed="true">Todas</button>
+              <button class="chip-btn" type="button" data-filter="confere" aria-pressed="false">Confere</button>
+              <button class="chip-btn" type="button" data-filter="registrar" aria-pressed="false">Registrar causa</button>
+              <button class="chip-btn" type="button" data-filter="repor" aria-pressed="false">Repor</button>
+            </div>
+          </div>
+          <div class="summary" aria-label="Resumo da conferência exibida">
+            <div><strong id="sum-itens">0</strong><span>itens exibidos</span></div>
+            <div><strong id="sum-div">0</strong><span>com divergência</span></div>
+            <div><strong id="sum-repor">0</strong><span>para repor</span></div>
+          </div>
+          <div class="sheet" aria-label="Planilha modelo de inventário interativa">
+            <div class="sheet-head"><span>Planilha modelo de inventário</span><span>dados de exemplo</span></div>
+            <table>
+              <colgroup><col style="width:30%" /><col style="width:16%" /><col style="width:16%" /><col style="width:17%" /><col style="width:21%" /></colgroup>
+              <thead>
+                <tr><th>Item</th><th class="num" title="Quantidade esperada">Esper.</th><th class="num" title="Quantidade contada">Cont.</th><th class="num" title="Divergência">Diverg.</th><th>Situação</th></tr>
+              </thead>
+              <tbody id="inv-body"></tbody>
+            </table>
+            <p class="sheet-note">Itens e quantidades fictícios, criados apenas para demonstrar o modelo.</p>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="panel" id="panel-2" role="tabpanel" aria-labelledby="tab-2" hidden>
+      <div class="panel-top">
+        <h3>Organização documental e checklist de conferência</h3>
+        <span class="badge">Projeto pessoal de estudo</span>
+      </div>
+      <p class="desc">Eu desenhei um modelo de organização de documentos para rotina administrativa e apoio jurídico, com classificação por tipo, controle de prazo e lista de pendências. Filtre os documentos pela situação e marque o checklist para ver o progresso da conferência.</p>
+      <div class="panel-grid">
+        <div>
+          <h4>Checklist de conferência</h4>
+          <div class="checklist" id="checklist"></div>
+          <div class="progress-row">
+            <strong id="progress-label">0 de 6 itens conferidos</strong>
+            <span id="progress-pct">0%</span>
+          </div>
+          <div class="progress-track" role="progressbar" aria-label="Progresso do checklist documental" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress-track">
+            <div class="progress-fill" id="progress-fill"></div>
+          </div>
+          <p class="progress-msg" id="progress-msg">Marque cada item conforme a conferência avança.</p>
+          <button class="reset-btn" id="check-reset" type="button">Recomeçar o checklist</button>
+          <div class="tools">
+            <span>Classificação documental</span>
+            <span>Controle de prazos</span>
+            <span>LGPD aplicada à rotina</span>
+          </div>
+        </div>
+        <div>
+          <div class="controls">
+            <div class="chips" id="doc-filters" role="group" aria-label="Filtrar documentos pela situação">
+              <button class="chip-btn" type="button" data-filter="todas" aria-pressed="true">Todos</button>
+              <button class="chip-btn" type="button" data-filter="conferencia" aria-pressed="false">Em conferência</button>
+              <button class="chip-btn" type="button" data-filter="pendente" aria-pressed="false">Pendente</button>
+              <button class="chip-btn" type="button" data-filter="conferido" aria-pressed="false">Conferido</button>
+            </div>
+          </div>
+          <div class="sheet" aria-label="Controle documental modelo interativo">
+            <div class="sheet-head"><span>Controle documental modelo</span><span>dados de exemplo</span></div>
+            <table>
+              <colgroup><col style="width:34%" /><col style="width:24%" /><col style="width:22%" /><col style="width:20%" /></colgroup>
+              <thead>
+                <tr><th>Documento</th><th>Classificação</th><th>Próximo passo</th><th>Situação</th></tr>
+              </thead>
+              <tbody id="doc-body"></tbody>
+            </table>
+            <p class="sheet-note">Documentos fictícios, criados apenas para demonstrar o modelo de classificação e acompanhamento.</p>
+          </div>
+          <p class="shows"><strong>O que esse projeto mostra de mim:</strong> eu trato documento como informação que precisa de dono, prazo e rastro, com o cuidado que minha formação forense e os estudos de LGPD reforçam.</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="panel" id="panel-3" role="tabpanel" aria-labelledby="tab-3" hidden>
+      <div class="panel-top">
+        <h3>Planilha de escalas e ocorrências operacionais</h3>
+        <span class="badge">Projeto pessoal de estudo</span>
+      </div>
+      <p class="desc">Eu organizei em planilha o que antes eu já fazia na prática com escalas de equipe, somando o registro de ocorrências que aprendi na operação logística. Troque de semana e clique em um dia para ver turnos, trocas, faltas e a ocorrência registrada.</p>
+      <div class="panel-grid">
+        <div>
+          <h4>Como funciona</h4>
+          <ol class="steps">
+            <li>Escala semanal por função e turno, com visão clara de quem cobre cada horário</li>
+            <li>Registro de trocas com data, envolvidos e confirmação das duas partes</li>
+            <li>Apontamento de faltas e atrasos ligado ao histórico da equipe</li>
+            <li>Registro de ocorrências do turno com descrição e providência tomada</li>
+          </ol>
+          <div class="tools">
+            <span>Excel intermediário</span>
+            <span>Histórico consultável</span>
+            <span>Comunicação com a equipe</span>
+          </div>
+          <p class="shows"><strong>O que esse projeto mostra de mim:</strong> eu sei transformar rotina confusa em informação organizada, que é o que uma equipe precisa para não depender de memória e de recado perdido.</p>
+        </div>
+        <div>
+          <div class="controls">
+            <div class="chips" id="week-switch" role="group" aria-label="Escolher a semana da escala modelo">
+              <button class="chip-btn" type="button" data-week="a" aria-pressed="true">Semana A</button>
+              <button class="chip-btn" type="button" data-week="b" aria-pressed="false">Semana B</button>
+            </div>
+          </div>
+          <div class="week-grid" id="week-grid" aria-label="Dias da escala modelo"></div>
+          <div class="day-detail" id="day-detail" aria-live="polite"></div>
+          <p class="sheet-note" style="border:1px solid var(--line);border-radius:12px;margin-top:14px">Escala e ocorrências fictícias, criadas apenas para demonstrar o modelo.</p>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="competencias">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker">Competências</p>
+      <h2>O que eu levo para a mesa no primeiro dia</h2>
+    </div>
+    <div class="cols">
+      <div class="col-card">
+        <h3>Rotina e controle</h3>
+        <ul>
+          <li><span><strong>Caixa e valores</strong>, com conferência e fechamento</span></li>
+          <li><span><strong>Estoque e inventário</strong>, com registro de divergências</span></li>
+          <li><span><strong>Documentos</strong>, com classificação, prazo e pendência</span></li>
+          <li><span><strong>Ocorrências</strong>, com histórico claro e consultável</span></li>
+        </ul>
+      </div>
+      <div class="col-card">
+        <h3>Ferramentas</h3>
+        <ul>
+          <li><span><strong>Excel intermediário</strong>, planilhas de escalas e controles</span></li>
+          <li><span><strong>Power BI básico</strong>, leitura e montagem inicial de painéis</span></li>
+          <li><span><strong>Pacote Office</strong>, com formação de 220 horas</span></li>
+          <li><span><strong>Sistemas internos</strong> e painéis de acompanhamento</span></li>
+        </ul>
+      </div>
+      <div class="col-card">
+        <h3>Jeito de trabalhar</h3>
+        <ul>
+          <li><span>Atendimento ao público com calma em ritmo alto</span></li>
+          <li><span>Inglês em aperfeiçoamento, com conversação prática de atendimento</span></li>
+          <li><span>Cuidado com informação sigilosa e dados pessoais</span></li>
+          <li><span>Aprendizado rápido de procedimento e sistema novo</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="skill-chart" aria-label="Gráfico dos níveis que eu declaro nas minhas competências">
+      <h3>Meus níveis, em leitura visual</h3>
+      <p class="chart-note">As barras mostram de forma visual os níveis que eu declaro aqui, sem nota e sem percentual. O que eu ainda estou aprendendo aparece como básico ou em aperfeiçoamento, do jeito que é.</p>
+      <div id="skill-bars"></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="formacao">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker">Formação e cursos</p>
+      <h2>Estudo contínuo, com o pé na prática</h2>
+      <p>Eu estou no primeiro semestre da graduação e mantenho uma rotina de cursos curtos voltados à rotina administrativa, documental e de proteção de dados.</p>
+    </div>
+
+    <div class="degree">
+      <p class="kicker">Graduação em andamento</p>
+      <h3>Investigação Forense e Perícia Criminal, UNIASSELVI</h3>
+      <p>Curso superior de tecnologia a distância, iniciado em novembro de 2026, com conclusão prevista para maio de 2029. A formação desenvolve análise de documentos, método de investigação, atenção a evidências e rigor com registro, habilidades que eu aplico também na rotina administrativa.</p>
+    </div>
+
+    <div class="edu">
+      <div class="edu-card">
+        <h3>Cursos concluídos</h3>
+        <ul>
+          <li><strong>Assistente Administrativo</strong><span class="meta">60 horas</span></li>
+          <li><strong>Informática e Pacote Office</strong><span class="meta">220 horas</span></li>
+          <li><strong>Fundamentos da LGPD, ENAP</strong><span class="meta">15 horas</span></li>
+          <li><strong>Atendimento ao Cliente</strong><span class="meta">60 horas</span></li>
+          <li><strong>Recepcionista</strong><span class="meta">80 horas</span></li>
+        </ul>
+      </div>
+      <div class="edu-card">
+        <h3>Cursos em andamento</h3>
+        <ul>
+          <li><strong>Como implementar a LGPD, Escola Virtual de Governo</strong><span class="meta">em andamento</span></li>
+          <li><strong>Atuação do Encarregado na LGPD, Escola Virtual de Governo</strong><span class="meta">em andamento</span></li>
+          <li><strong>Governança de Dados, Escola Virtual de Governo</strong><span class="meta">em andamento</span></li>
+          <li><strong>Auditoria de Gestão Documental e Arquivos Permanentes, Escola Virtual de Governo</strong><span class="meta">em andamento</span></li>
+          <li><strong>CS50 Introduction to Cybersecurity, Harvard</strong><span class="meta">em andamento</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap future">
+    <p>Meu plano de longo prazo é crescer para a área de governança, riscos e compliance, e é justamente por isso que eu quero começar bem pela base administrativa, aprendendo a rotina real de documentos, controles e processos.</p>
+  </div>
+</section>
+
+<section id="contato" style="padding-top:0">
+  <div class="wrap">
+    <div class="contact">
+      <h2>Vamos conversar sobre uma oportunidade de estágio</h2>
+      <p>Eu procuro estágio administrativo, de assistente jurídico, backoffice, operações, análise documental, financeiro ou seguros, no Rio de Janeiro ou em modelo remoto ou híbrido. Meu perfil completo, com formação e experiências, está no LinkedIn.</p>
+      <a class="btn btn-gold" href="https://www.linkedin.com/in/maria-simoes-9bb833417/" target="_blank" rel="noopener">Falar comigo pelo LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-in">
+    <div>
+      <strong>Maria Eduarda Simões Sena</strong><br />
+      <span>Portfólio de administração, estudante de Investigação Forense e Perícia Criminal na UNIASSELVI</span>
+    </div>
+    <a href="https://www.linkedin.com/in/maria-simoes-9bb833417/" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+
+  /* Mini Madu ilustrada, ruiva cacheada, desenhada em vetor */
+  function propSVG(variant) {
+    if (variant === "cash") {
+      return '<g class="prop"><rect x="168" y="168" width="52" height="66" rx="8" fill="#fffaf1" stroke="#cdb287" stroke-width="3"/>' +
+        '<rect x="178" y="180" width="32" height="12" rx="3" fill="#f3e7d3"/>' +
+        '<circle cx="183" cy="206" r="4" fill="#b98a3e"/><circle cx="194" cy="206" r="4" fill="#b98a3e"/><circle cx="205" cy="206" r="4" fill="#b98a3e"/>' +
+        '<circle cx="183" cy="219" r="4" fill="#d9bc82"/><circle cx="194" cy="219" r="4" fill="#d9bc82"/><circle cx="205" cy="219" r="4" fill="#7a2432"/></g>';
+    }
+    if (variant === "stock") {
+      return '<g class="prop"><path d="M166 196 L196 182 L226 196 L226 232 L166 232 Z" fill="#d9a05b" stroke="#b98a3e" stroke-width="3"/>' +
+        '<path d="M166 196 L196 210 L226 196" fill="none" stroke="#b98a3e" stroke-width="3"/>' +
+        '<path d="M196 182 L196 210" stroke="#b98a3e" stroke-width="3"/>' +
+        '<rect x="180" y="216" width="32" height="10" rx="2" fill="#fffaf1"/></g>';
+    }
+    if (variant === "sheet") {
+      return '<g class="prop"><rect x="162" y="164" width="62" height="74" rx="9" fill="#3d0f17"/>' +
+        '<rect x="169" y="172" width="48" height="52" rx="5" fill="#fffaf1"/>' +
+        '<rect class="bar" x="176" y="198" width="8" height="20" rx="2" fill="#b98a3e"/>' +
+        '<rect class="bar bar2" x="189" y="190" width="8" height="28" rx="2" fill="#7a2432"/>' +
+        '<rect class="bar bar3" x="202" y="182" width="8" height="36" rx="2" fill="#5c1a24"/>' +
+        '<circle cx="193" cy="232" r="3" fill="#d9bc82"/></g>';
+    }
+    if (variant === "occurrence") {
+      return '<g class="prop"><rect x="168" y="160" width="52" height="72" rx="8" fill="#fffaf1" stroke="#cdb287" stroke-width="3"/>' +
+        '<rect x="184" y="152" width="20" height="14" rx="5" fill="#b98a3e"/>' +
+        '<path d="M178 184 L210 184 M178 198 L210 198 M178 212 L198 212" stroke="#d9bc82" stroke-width="4" stroke-linecap="round"/>' +
+        '<path class="check" d="M180 222 L188 230 L204 214" fill="none" stroke="#38664a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>';
+    }
+    if (variant === "systems") {
+      return '<g class="prop"><rect x="158" y="182" width="70" height="46" rx="7" fill="#3d0f17"/>' +
+        '<rect x="165" y="189" width="56" height="32" rx="4" fill="#fbf4e8"/>' +
+        '<rect x="170" y="195" width="22" height="6" rx="3" fill="#b98a3e"/>' +
+        '<rect x="170" y="206" width="34" height="5" rx="2" fill="#d9bc82"/>' +
+        '<rect x="170" y="214" width="27" height="5" rx="2" fill="#d9bc82"/>' +
+        '<path d="M150 236 L236 236 L228 228 L158 228 Z" fill="#5c1a24"/></g>';
+    }
+    if (variant === "search") {
+      return '<g class="prop"><circle cx="192" cy="192" r="27" fill="rgba(255,250,241,.55)" stroke="#b98a3e" stroke-width="6"/>' +
+        '<path d="M212 214 L232 238" stroke="#5c1a24" stroke-width="10" stroke-linecap="round"/>' +
+        '<path class="check" d="M180 193 L189 202 L206 182" fill="none" stroke="#7a2432" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>';
+    }
+    return '<g class="prop"><g class="paper paper2"><rect x="172" y="168" width="46" height="60" rx="6" fill="#f3e7d3" stroke="#cdb287" stroke-width="3" transform="rotate(7 195 198)"/></g>' +
+      '<g class="paper"><rect x="160" y="162" width="48" height="64" rx="6" fill="#fffaf1" stroke="#cdb287" stroke-width="3"/>' +
+      '<path d="M170 180 L198 180 M170 193 L198 193 M170 206 L190 206" stroke="#d9bc82" stroke-width="4" stroke-linecap="round"/>' +
+      '<path class="check" d="M172 216 L179 222 L192 210" fill="none" stroke="#38664a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g></g>';
+  }
+
+  function maduSVG(variant) {
+    var curls = "";
+    var spots = [
+      [66,58,17],[76,36,18],[98,24,19],[122,20,19],[146,26,18],[164,40,17],[172,62,16],
+      [174,88,15],[170,114,14],[68,86,16],[66,112,15],[86,30,15],[136,28,15],[58,74,13],[182,76,13]
+    ];
+    var shades = ["#b5502a","#c96a3b","#9c4423","#c05a30"];
+    spots.forEach(function (s, i) {
+      curls += '<circle cx="' + s[0] + '" cy="' + s[1] + '" r="' + s[2] + '" fill="' + shades[i % shades.length] + '"/>';
+    });
+    return '<svg class="madu-svg" viewBox="0 0 240 282" role="img" aria-label="Minha versão ilustrada, ruiva cacheada, em rotina administrativa">' +
+      '<ellipse cx="118" cy="272" rx="62" ry="8" fill="rgba(61,15,23,.16)"/>' +
+      '<path d="M92 224 L90 262 L110 262 L114 224 Z" fill="#3d2b2e"/>' +
+      '<path d="M126 224 L132 262 L152 262 L148 224 Z" fill="#3d2b2e"/>' +
+      '<ellipse cx="98" cy="266" rx="15" ry="6" fill="#2b171b"/><ellipse cx="144" cy="266" rx="15" ry="6" fill="#2b171b"/>' +
+      '<ellipse cx="120" cy="84" rx="60" ry="66" fill="#9c4423"/>' +
+      '<path d="M80 154 Q54 188 62 220" fill="none" stroke="#5c1a24" stroke-width="17" stroke-linecap="round"/>' +
+      '<circle cx="63" cy="224" r="9" fill="#f7d9c4"/>' +
+      '<path d="M76 150 Q120 130 164 150 L174 230 L66 230 Z" fill="#5c1a24"/>' +
+      '<path d="M103 140 L120 180 L137 140 L133 230 L107 230 Z" fill="#fbf0da"/>' +
+      '<path d="M103 140 L120 180 L96 152 Z" fill="#7a2432"/><path d="M137 140 L120 180 L144 152 Z" fill="#7a2432"/>' +
+      '<circle cx="120" cy="196" r="4" fill="#b98a3e"/><circle cx="120" cy="214" r="4" fill="#b98a3e"/>' +
+      '<g class="arm-r"><path d="M162 154 Q192 182 186 214" fill="none" stroke="#5c1a24" stroke-width="17" stroke-linecap="round"/>' +
+      '<circle cx="185" cy="218" r="9" fill="#f7d9c4"/></g>' +
+      '<rect x="111" y="116" width="18" height="22" rx="7" fill="#eec39f"/>' +
+      '<ellipse cx="120" cy="82" rx="39" ry="45" fill="#f7d9c4"/>' +
+      curls +
+      '<circle cx="88" cy="52" r="13" fill="#c96a3b"/><circle cx="110" cy="42" r="14" fill="#b5502a"/>' +
+      '<circle cx="134" cy="42" r="14" fill="#c05a30"/><circle cx="154" cy="54" r="12" fill="#9c4423"/>' +
+      '<path d="M95 74 Q104 69 113 74" fill="none" stroke="#7a3a20" stroke-width="3.4" stroke-linecap="round"/>' +
+      '<path d="M127 74 Q136 69 145 74" fill="none" stroke="#7a3a20" stroke-width="3.4" stroke-linecap="round"/>' +
+      '<g class="eye"><ellipse cx="104" cy="86" rx="5" ry="6.4" fill="#2b171b"/><circle cx="105.8" cy="83.6" r="1.8" fill="#fff"/></g>' +
+      '<g class="eye"><ellipse cx="136" cy="86" rx="5" ry="6.4" fill="#2b171b"/><circle cx="137.8" cy="83.6" r="1.8" fill="#fff"/></g>' +
+      '<path d="M120 90 Q117 99 121 101" fill="none" stroke="#d99a72" stroke-width="3" stroke-linecap="round"/>' +
+      '<path d="M108 108 Q120 118 132 108" fill="none" stroke="#a34a3a" stroke-width="4" stroke-linecap="round"/>' +
+      '<ellipse cx="92" cy="100" rx="8" ry="5" fill="#e89a7d" opacity=".55"/>' +
+      '<ellipse cx="148" cy="100" rx="8" ry="5" fill="#e89a7d" opacity=".55"/>' +
+      propSVG(variant) +
+      '</svg>';
+  }
+
+  document.querySelectorAll(".madu-slot[data-variant]").forEach(function (slot) {
+    slot.innerHTML = maduSVG(slot.getAttribute("data-variant"));
+  });
+
+  /* Cena de abertura, foco na experiência administrativa */
+  var scenes = [
+    { variant: "cash", caption: "Eu confiro caixa e valores na abertura e no fechamento, com registro correto de cada venda." },
+    { variant: "stock", caption: "Eu controlo estoque e inventário, comparando o esperado com o contado e registrando cada divergência." },
+    { variant: "sheet", caption: "Eu monto planilhas de escalas em Excel, com turnos, trocas e faltas organizados para a equipe." },
+    { variant: "occurrence", caption: "Eu registro ocorrências com descrição clara do problema e da providência tomada." },
+    { variant: "docs", caption: "Eu organizo documentos e informações com classificação, prazo e pendência acompanhados." },
+    { variant: "systems", caption: "Eu uso sistemas e painéis de acompanhamento para seguir pendências e não perder nenhum prazo." }
+  ];
+  var stageCard = document.getElementById("stage-card");
+  var stageMadu = document.getElementById("stage-madu");
+  var stageCaption = document.getElementById("stage-caption");
+  var stageBar = document.getElementById("stage-bar");
+  var stageChips = Array.prototype.slice.call(document.querySelectorAll("#stage-chips span"));
+  var playBtn = document.getElementById("play-btn");
+  var playIcon = document.getElementById("play-icon");
+  var playLabel = document.getElementById("play-label");
+  var sceneIndex = 0;
+  var playing = true;
+  var timer = null;
+  var SCENE_MS = 3000;
+
+  function showScene(i) {
+    sceneIndex = i;
+    stageMadu.innerHTML = maduSVG(scenes[i].variant);
+    stageCaption.textContent = scenes[i].caption;
+    stageChips.forEach(function (chip, j) { chip.classList.toggle("active", j === i); });
+    stageBar.style.transition = "none";
+    stageBar.style.width = ((i) / scenes.length * 100) + "%";
+    requestAnimationFrame(function () {
+      requestAnimationFrame(function () {
+        if (playing) {
+          stageBar.style.transition = "width " + SCENE_MS + "ms linear";
+          stageBar.style.width = ((i + 1) / scenes.length * 100) + "%";
+        }
+      });
+    });
+  }
+  function schedule() {
+    clearTimeout(timer);
+    if (!playing) return;
+    timer = setTimeout(function () {
+      showScene((sceneIndex + 1) % scenes.length);
+      schedule();
+    }, SCENE_MS);
+  }
+  function setPlaying(value) {
+    playing = value;
+    stageCard.classList.toggle("paused", !playing);
+    playBtn.setAttribute("aria-pressed", playing ? "true" : "false");
+    playIcon.textContent = playing ? "❚❚" : "▶";
+    playLabel.textContent = playing ? "Pausar" : "Reproduzir";
+    if (playing) { showScene(sceneIndex); schedule(); }
+    else {
+      clearTimeout(timer);
+      var current = stageBar.getBoundingClientRect().width;
+      var total = stageBar.parentElement.getBoundingClientRect().width;
+      stageBar.style.transition = "none";
+      stageBar.style.width = (total ? (current / total * 100) : 0) + "%";
+    }
+  }
+  playBtn.addEventListener("click", function () { setPlaying(!playing); });
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    playing = false;
+    stageCard.classList.add("paused");
+    playBtn.setAttribute("aria-pressed", "false");
+    playIcon.textContent = "▶";
+    playLabel.textContent = "Reproduzir";
+  }
+  showScene(0);
+  schedule();
+
+  /* Abas dos projetos */
+  var tabs = Array.prototype.slice.call(document.querySelectorAll(".tab"));
+  function selectTab(tab) {
+    tabs.forEach(function (t) {
+      var active = t === tab;
+      t.setAttribute("aria-selected", active ? "true" : "false");
+      document.getElementById(t.getAttribute("aria-controls")).hidden = !active;
+    });
+  }
+  tabs.forEach(function (tab, i) {
+    tab.addEventListener("click", function () { selectTab(tab); });
+    tab.addEventListener("keydown", function (e) {
+      if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+      var next = e.key === "ArrowRight" ? (i + 1) % tabs.length : (i - 1 + tabs.length) % tabs.length;
+      tabs[next].focus();
+      selectTab(tabs[next]);
+    });
+  });
+
+  function setPressed(container, activeBtn) {
+    container.querySelectorAll("button").forEach(function (b) {
+      b.setAttribute("aria-pressed", b === activeBtn ? "true" : "false");
+    });
+  }
+  function normalize(text) {
+    return text.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+  }
+
+  /* Projeto 1, inventário interativo */
+  var inventory = [
+    { item: "Copos descartáveis", esperado: 120, contado: 120, minimo: 40 },
+    { item: "Guardanapos", esperado: 80, contado: 74, minimo: 50 },
+    { item: "Leite em caixa", esperado: 36, contado: 36, minimo: 18 },
+    { item: "Açúcar em sachê", esperado: 200, contado: 150, minimo: 160 },
+    { item: "Tampas para copo", esperado: 90, contado: 96, minimo: 40 },
+    { item: "Etiquetas de arquivo", esperado: 60, contado: 58, minimo: 25 },
+    { item: "Pastas de arquivo", esperado: 45, contado: 30, minimo: 35 },
+    { item: "Canetas", esperado: 72, contado: 72, minimo: 30 }
+  ];
+  function invStatus(row) {
+    var diff = row.contado - row.esperado;
+    if (row.contado < row.minimo) return { key: "repor", label: "Repor e registrar", pill: "pill-bad", diff: diff };
+    if (diff !== 0) return { key: "registrar", label: "Registrar causa", pill: "pill-warn", diff: diff };
+    return { key: "confere", label: "Confere", pill: "pill-ok", diff: diff };
+  }
+  var invFilter = "todas";
+  var invSearch = document.getElementById("inv-search");
+  function renderInventory() {
+    var term = normalize(invSearch.value.trim());
+    var rows = inventory.filter(function (row) {
+      var status = invStatus(row);
+      var matchFilter = invFilter === "todas" || status.key === invFilter;
+      var matchTerm = !term || normalize(row.item).indexOf(term) !== -1;
+      return matchFilter && matchTerm;
+    });
+    var body = document.getElementById("inv-body");
+    if (!rows.length) {
+      body.innerHTML = '<tr class="empty-row"><td colspan="5">Nenhum item encontrado com essa busca e esse filtro. Tente outro termo.</td></tr>';
+    } else {
+      body.innerHTML = rows.map(function (row) {
+        var status = invStatus(row);
+        var diffText = status.diff === 0 ? "0" : (status.diff < 0 ? Math.abs(status.diff) + " a menos" : status.diff + " a mais");
+        return "<tr><td>" + row.item + '</td><td class="num">' + row.esperado + '</td><td class="num">' + row.contado +
+          '</td><td class="num">' + diffText + '</td><td><span class="pill ' + status.pill + '">' + status.label + "</span></td></tr>";
+      }).join("");
+    }
+    document.getElementById("sum-itens").textContent = rows.length;
+    document.getElementById("sum-div").textContent = rows.filter(function (r) { return invStatus(r).diff !== 0; }).length;
+    document.getElementById("sum-repor").textContent = rows.filter(function (r) { return invStatus(r).key === "repor"; }).length;
+
+    var divergent = rows.filter(function (r) { return invStatus(r).diff !== 0; });
+    var max = divergent.reduce(function (m, r) { return Math.max(m, Math.abs(invStatus(r).diff)); }, 0);
+    var chart = document.getElementById("inv-chart");
+    if (!divergent.length) {
+      chart.innerHTML = '<p class="chart-note">Nenhuma divergência nos itens exibidos. A conferência fechou.</p>';
+    } else {
+      chart.innerHTML = divergent.map(function (row) {
+        var diff = Math.abs(invStatus(row).diff);
+        var width = max ? Math.round(diff / max * 100) : 0;
+        return '<div class="bar-row"><span class="bar-label">' + row.item + '</span>' +
+          '<span class="bar-track"><span class="bar-fill" style="display:block;width:' + width + '%"></span></span>' +
+          '<span class="bar-value">' + diff + " un.</span></div>";
+      }).join("");
+    }
+  }
+  invSearch.addEventListener("input", renderInventory);
+  var invFilters = document.getElementById("inv-filters");
+  invFilters.addEventListener("click", function (e) {
+    var btn = e.target.closest("button");
+    if (!btn) return;
+    invFilter = btn.getAttribute("data-filter");
+    setPressed(invFilters, btn);
+    renderInventory();
+  });
+  renderInventory();
+
+  /* Projeto 2, documentos e checklist */
+  var documents = [
+    { doc: "Contrato de prestação", tipo: "Contratos", passo: "Coletar assinatura", status: "pendente", label: "Pendente", pill: "pill-warn" },
+    { doc: "Comprovante de pagamento", tipo: "Financeiro", passo: "Arquivar", status: "conferido", label: "Conferido", pill: "pill-ok" },
+    { doc: "Documento de cliente", tipo: "Cadastro", passo: "Conferir dados", status: "conferencia", label: "Em conferência", pill: "pill-warn" },
+    { doc: "Relatório mensal", tipo: "Relatórios", passo: "Entregar no fechamento", status: "conferido", label: "Conferido", pill: "pill-ok" },
+    { doc: "Nota fiscal de fornecedor", tipo: "Financeiro", passo: "Conferir valores", status: "conferencia", label: "Em conferência", pill: "pill-warn" },
+    { doc: "Termo de consentimento", tipo: "LGPD", passo: "Registrar no controle", status: "pendente", label: "Pendente", pill: "pill-bad" }
+  ];
+  var docFilter = "todas";
+  function renderDocuments() {
+    var rows = documents.filter(function (d) { return docFilter === "todas" || d.status === docFilter; });
+    document.getElementById("doc-body").innerHTML = rows.length ? rows.map(function (d) {
+      return "<tr><td>" + d.doc + "</td><td>" + d.tipo + "</td><td>" + d.passo +
+        '</td><td><span class="pill ' + d.pill + '">' + d.label + "</span></td></tr>";
+    }).join("") : '<tr class="empty-row"><td colspan="4">Nenhum documento nessa situação.</td></tr>';
+  }
+  var docFilters = document.getElementById("doc-filters");
+  docFilters.addEventListener("click", function (e) {
+    var btn = e.target.closest("button");
+    if (!btn) return;
+    docFilter = btn.getAttribute("data-filter");
+    setPressed(docFilters, btn);
+    renderDocuments();
+  });
+  renderDocuments();
+
+  var checkItems = [
+    "Documento identificado e classificado",
+    "Nomes, datas e valores conferidos",
+    "Assinaturas e anexos verificados",
+    "Prazo registrado no controle",
+    "Pendência com responsável definido",
+    "Arquivo nomeado no padrão da equipe"
+  ];
+  var checked = checkItems.map(function () { return false; });
+  var checklist = document.getElementById("checklist");
+  function renderChecklist() {
+    checklist.innerHTML = checkItems.map(function (item, i) {
+      return '<button class="check-item" type="button" data-index="' + i + '" aria-pressed="' + checked[i] + '">' +
+        '<span class="box" aria-hidden="true">✓</span><span>' + item + "</span></button>";
+    }).join("");
+    var done = checked.filter(Boolean).length;
+    var pct = Math.round(done / checkItems.length * 100);
+    document.getElementById("progress-label").textContent = done + " de " + checkItems.length + " itens conferidos";
+    document.getElementById("progress-pct").textContent = pct + "%";
+    document.getElementById("progress-fill").style.width = pct + "%";
+    document.getElementById("progress-track").setAttribute("aria-valuenow", pct);
+    var msg = document.getElementById("progress-msg");
+    if (done === 0) msg.textContent = "Marque cada item conforme a conferência avança.";
+    else if (done < checkItems.length) msg.innerHTML = "Conferência em andamento. Faltam <strong>" + (checkItems.length - done) + " itens</strong> para fechar o documento.";
+    else msg.innerHTML = "<strong>Documento conferido por completo.</strong> Pronto para arquivar e registrar no controle.";
+  }
+  checklist.addEventListener("click", function (e) {
+    var btn = e.target.closest(".check-item");
+    if (!btn) return;
+    var i = Number(btn.getAttribute("data-index"));
+    checked[i] = !checked[i];
+    renderChecklist();
+  });
+  document.getElementById("check-reset").addEventListener("click", function () {
+    checked = checkItems.map(function () { return false; });
+    renderChecklist();
+  });
+  renderChecklist();
+
+  /* Projeto 3, escalas interativas */
+  var weeks = {
+    a: [
+      { dia: "Segunda", manha: "Caixa e atendimento", tarde: "Estoque e documentos", tag: "Sem ocorrência", detalhe: "Turnos completos nos dois períodos, sem troca e sem falta.", ocorrencia: "Nenhuma ocorrência registrada neste dia." },
+      { dia: "Terça", manha: "Documentos e cadastro", tarde: "Caixa e atendimento", tag: "Troca registrada", detalhe: "Troca de turno registrada com confirmação das duas partes e escala atualizada.", ocorrencia: "Ocorrência resolvida no próprio turno, com registro no histórico." },
+      { dia: "Quarta", manha: "Caixa e atendimento", tarde: "Estoque e inventário", tag: "Falta apontada", detalhe: "Falta no turno da tarde apontada no histórico, com cobertura reorganizada.", ocorrencia: "Inventário parcial adiado para o dia seguinte, com pendência registrada." },
+      { dia: "Quinta", manha: "Estoque e inventário", tarde: "Documentos e cadastro", tag: "Ocorrência registrada", detalhe: "Divergência de estoque identificada na conferência da manhã.", ocorrencia: "Causa registrada e providência definida, com responsável pelo acompanhamento." },
+      { dia: "Sexta", manha: "Caixa e atendimento", tarde: "Fechamento e relatórios", tag: "Fechamento", detalhe: "Conferência de valores e fechamento da semana com pendências listadas.", ocorrencia: "Relatório da semana entregue com o histórico de trocas e faltas." }
+    ],
+    b: [
+      { dia: "Segunda", manha: "Documentos e cadastro", tarde: "Caixa e atendimento", tag: "Sem ocorrência", detalhe: "Semana aberta com escala conferida e documentos do fim de semana organizados.", ocorrencia: "Nenhuma ocorrência registrada neste dia." },
+      { dia: "Terça", manha: "Estoque e inventário", tarde: "Caixa e atendimento", tag: "Conferência", detalhe: "Conferência de itens de maior giro, com divergências registradas.", ocorrencia: "Reposição solicitada para os itens abaixo do mínimo." },
+      { dia: "Quarta", manha: "Caixa e atendimento", tarde: "Documentos e cadastro", tag: "Troca registrada", detalhe: "Troca de horário combinada e confirmada, com escala republicada para a equipe.", ocorrencia: "Nenhuma pendência aberta ao fim do dia." },
+      { dia: "Quinta", manha: "Caixa e atendimento", tarde: "Estoque e documentos", tag: "Atraso apontado", detalhe: "Atraso no início do turno registrado no histórico, sem impacto no atendimento.", ocorrencia: "Ocorrência encerrada com registro da providência." },
+      { dia: "Sexta", manha: "Estoque e inventário", tarde: "Fechamento e relatórios", tag: "Fechamento", detalhe: "Inventário da semana conferido e valores fechados.", ocorrencia: "Pendências da semana listadas com responsável e prazo." }
+    ]
+  };
+  var currentWeek = "a";
+  var selectedDay = 0;
+  function renderWeek() {
+    var days = weeks[currentWeek];
+    document.getElementById("week-grid").innerHTML = days.map(function (d, i) {
+      return '<button class="day-btn" type="button" data-day="' + i + '" aria-pressed="' + (i === selectedDay) + '">' +
+        "<strong>" + d.dia + "</strong><span>Manhã, " + d.manha + "</span><span>Tarde, " + d.tarde + '</span>' +
+        '<span class="tag">' + d.tag + "</span></button>";
+    }).join("");
+    var d = days[selectedDay];
+    document.getElementById("day-detail").innerHTML =
+      "<h4>" + d.dia + ", semana " + currentWeek.toUpperCase() + "</h4>" +
+      "<p><strong>Turnos.</strong> Manhã com " + d.manha.toLowerCase() + " e tarde com " + d.tarde.toLowerCase() + ".</p>" +
+      "<p><strong>Registro do dia.</strong> " + d.detalhe + "</p>" +
+      "<p><strong>Ocorrência.</strong> " + d.ocorrencia + "</p>";
+  }
+  var weekSwitch = document.getElementById("week-switch");
+  weekSwitch.addEventListener("click", function (e) {
+    var btn = e.target.closest("button");
+    if (!btn) return;
+    currentWeek = btn.getAttribute("data-week");
+    selectedDay = 0;
+    setPressed(weekSwitch, btn);
+    renderWeek();
+  });
+  document.getElementById("week-grid").addEventListener("click", function (e) {
+    var btn = e.target.closest(".day-btn");
+    if (!btn) return;
+    selectedDay = Number(btn.getAttribute("data-day"));
+    renderWeek();
+  });
+  renderWeek();
+
+  /* Gráfico de competências */
+  var skills = [
+    { nome: "Conferência de caixa e valores", nivel: "Prática diária no trabalho", largura: 92 },
+    { nome: "Estoque e inventário", nivel: "Prática recorrente no trabalho", largura: 86 },
+    { nome: "Excel", nivel: "Intermediário", largura: 68 },
+    { nome: "Organização de documentos", nivel: "Prática recorrente e estudo", largura: 74 },
+    { nome: "Registro de ocorrências", nivel: "Prática recorrente no trabalho", largura: 80 },
+    { nome: "Pacote Office", nivel: "Formação concluída de 220 horas", largura: 70 },
+    { nome: "Power BI", nivel: "Básico, em aprendizado", largura: 34 },
+    { nome: "Inglês", nivel: "Em aperfeiçoamento", largura: 52 }
+  ];
+  document.getElementById("skill-bars").innerHTML = skills.map(function (s) {
+    return '<div class="bar-row"><span class="bar-label">' + s.nome + '</span>' +
+      '<span class="bar-track"><span class="bar-fill" style="display:block;width:' + s.largura + '%"></span></span>' +
+      '<span class="bar-value">' + s.nivel + "</span></div>";
+  }).join("");
+})();
+</script>
+</body>
+</html>
